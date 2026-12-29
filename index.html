@@ -8,16 +8,90 @@
     <link rel="stylesheet" href="assets/css/custom.css" />
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
       <div class="container">
-        <a class="navbar-brand" href="#">Site Name</a>
+        <a class="navbar-brand fw-semibold" href="#">Site Name</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-primary btn-sm mt-2 mt-lg-0" href="#cta">Get Started</a>
+            </li>
+          </ul>
+        </div>
       </div>
     </nav>
 
-    <main class="container py-5">
-      <h1>Starter Template</h1>
-      <p class="lead">Ready to build.</p>
+    <!-- Hero -->
+    <header class="hero-section py-5 border-bottom">
+      <div class="container py-5 text-center">
+        <h1 class="display-5 fw-bold">Your Headline Goes Here</h1>
+        <p class="lead text-body-secondary mx-auto mb-4" style="max-width: 600px;">
+          A concise value proposition for whatever project you spin up from this template.
+        </p>
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+          <a href="#features" class="btn btn-primary btn-lg px-4">Primary Action</a>
+          <a href="#about" class="btn btn-outline-secondary btn-lg px-4">Secondary Action</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Card Grid -->
+    <main class="container py-5" id="features">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Section One</h5>
+              <p class="card-text text-body-secondary">Short description of this feature, offering, or link.</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">Learn more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Section Two</h5>
+              <p class="card-text text-body-secondary">Short description of this feature, offering, or link.</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">Learn more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Section Three</h5>
+              <p class="card-text text-body-secondary">Short description of this feature, offering, or link.</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">Learn more</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </main>
+
+    <!-- Footer -->
+    <footer class="border-top py-4 mt-5">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center">
+        <span class="text-body-secondary small">© 2026 Site Name</span>
+        <ul class="nav">
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary small">Privacy</a></li>
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary small">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
 
     <script src="assets/js/bootstrap.bundle.min.js"></script>
   </body>
