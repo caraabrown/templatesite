@@ -35,70 +35,101 @@
       </div>
     </nav>
 
-    <!-- Header (from screenshot) -->
-    <header class="container py-5">
-      <div class="d-flex align-items-center gap-2 text-uppercase small fw-semibold text-body-secondary mb-4 pb-2 border-bottom" style="letter-spacing: 0.08em;">
-        <span class="d-inline-block bg-body-secondary" style="width: 12px; height: 1px;"></span>
-        <span>Containers</span>
-      </div>
-
-      <div class="p-5 rounded-3 bg-body-tertiary">
+    <!-- Header -->
+    <header class="bg-body-tertiary py-5">
+      <div class="container py-3">
         <h1 class="display-3 fw-normal mb-3">Hello, world!</h1>
-        <p class="lead text-body-secondary mb-4">
+        <p class="lead mb-4">
           This is a simple hero unit, a simple jumbotron-style component for calling extra attention to featured content or information.
         </p>
         <hr class="my-4" />
-        <p class="mb-0 text-body-secondary">
+        <p class="mb-0">
           It uses utility classes for typography and spacing to space content out within the larger container.
         </p>
       </div>
     </header>
 
-    <!-- Top Section: 5 Columns, 3 Tiles Each -->
-    <section class="container py-4" id="top-grid">
-      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-3">
+    <!-- Top Section: 3 Columns, 3 Tiles Each -->
+    <section class="container py-5" id="top-grid">
+      <div class="row g-4">
         <!-- Column 1 -->
-        <div class="col">
+        <div class="col-md-4">
           <div class="d-flex flex-column gap-3">
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 1 · Tile 1</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 1 · Tile 2</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 1 · Tile 3</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
           </div>
         </div>
 
         <!-- Column 2 -->
-        <div class="col">
+        <div class="col-md-4">
           <div class="d-flex flex-column gap-3">
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 2 · Tile 1</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 2 · Tile 2</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 2 · Tile 3</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
           </div>
         </div>
 
         <!-- Column 3 -->
-        <div class="col">
+        <div class="col-md-4">
           <div class="d-flex flex-column gap-3">
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 3 · Tile 1</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 3 · Tile 2</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 3 · Tile 3</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-          </div>
-        </div>
-
-        <!-- Column 4 (Added) -->
-        <div class="col">
-          <div class="d-flex flex-column gap-3">
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 4 · Tile 1</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 4 · Tile 2</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 4 · Tile 3</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-          </div>
-        </div>
-
-        <!-- Column 5 (Added) -->
-        <div class="col">
-          <div class="d-flex flex-column gap-3">
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 5 · Tile 1</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 5 · Tile 2</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
-            <div class="card shadow-sm"><div class="card-body"><h6 class="card-title mb-1">Col 5 · Tile 3</h6><p class="card-text small text-body-secondary mb-0">Tile summary.</p></div></div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -129,10 +160,11 @@
         <div class="tab-pane fade show active" id="tab-one" role="tabpanel" aria-labelledby="tab-one-btn">
           <div class="row g-4">
             <div class="col-md-4">
-              <div class="card h-100 shadow-sm">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
                 <div class="card-body">
                   <h5 class="card-title">Tab 1 · Box 1</h5>
-                  <p class="card-text text-body-secondary">Short description for this item.</p>
+                  <p class="card-text">Short description for this item.</p>
                   <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t1-b1" aria-expanded="false" aria-controls="t1-b1">
                     Expand
                   </button>
@@ -145,10 +177,11 @@
               </div>
             </div>
             <div class="col-md-4">
-              <div class="card h-100 shadow-sm">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
                 <div class="card-body">
                   <h5 class="card-title">Tab 1 · Box 2</h5>
-                  <p class="card-text text-body-secondary">Short description for this item.</p>
+                  <p class="card-text">Short description for this item.</p>
                   <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t1-b2" aria-expanded="false" aria-controls="t1-b2">
                     Expand
                   </button>
@@ -161,10 +194,11 @@
               </div>
             </div>
             <div class="col-md-4">
-              <div class="card h-100 shadow-sm">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
                 <div class="card-body">
                   <h5 class="card-title">Tab 1 · Box 3</h5>
-                  <p class="card-text text-body-secondary">Short description for this item.</p>
+                  <p class="card-text">Short description for this item.</p>
                   <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t1-b3" aria-expanded="false" aria-controls="t1-b3">
                     Expand
                   </button>
@@ -183,10 +217,11 @@
         <div class="tab-pane fade" id="tab-two" role="tabpanel" aria-labelledby="tab-two-btn">
           <div class="row g-4">
             <div class="col-md-4">
-              <div class="card h-100 shadow-sm">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
                 <div class="card-body">
                   <h5 class="card-title">Tab 2 · Box 1</h5>
-                  <p class="card-text text-body-secondary">Short description for this item.</p>
+                  <p class="card-text">Short description for this item.</p>
                   <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t2-b1" aria-expanded="false" aria-controls="t2-b1">
                     Expand
                   </button>
@@ -199,10 +234,11 @@
               </div>
             </div>
             <div class="col-md-4">
-              <div class="card h-100 shadow-sm">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
                 <div class="card-body">
                   <h5 class="card-title">Tab 2 · Box 2</h5>
-                  <p class="card-text text-body-secondary">Short description for this item.</p>
+                  <p class="card-text">Short description for this item.</p>
                   <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t2-b2" aria-expanded="false" aria-controls="t2-b2">
                     Expand
                   </button>
@@ -215,10 +251,11 @@
               </div>
             </div>
             <div class="col-md-4">
-              <div class="card h-100 shadow-sm">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
                 <div class="card-body">
                   <h5 class="card-title">Tab 2 · Box 3</h5>
-                  <p class="card-text text-body-secondary">Short description for this item.</p>
+                  <p class="card-text">Short description for this item.</p>
                   <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t2-b3" aria-expanded="false" aria-controls="t2-b3">
                     Expand
                   </button>
@@ -237,10 +274,11 @@
         <div class="tab-pane fade" id="tab-three" role="tabpanel" aria-labelledby="tab-three-btn">
           <div class="row g-4">
             <div class="col-md-4">
-              <div class="card h-100 shadow-sm">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
                 <div class="card-body">
                   <h5 class="card-title">Tab 3 · Box 1</h5>
-                  <p class="card-text text-body-secondary">Short description for this item.</p>
+                  <p class="card-text">Short description for this item.</p>
                   <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t3-b1" aria-expanded="false" aria-controls="t3-b1">
                     Expand
                   </button>
@@ -253,10 +291,11 @@
               </div>
             </div>
             <div class="col-md-4">
-              <div class="card h-100 shadow-sm">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
                 <div class="card-body">
                   <h5 class="card-title">Tab 3 · Box 2</h5>
-                  <p class="card-text text-body-secondary">Short description for this item.</p>
+                  <p class="card-text">Short description for this item.</p>
                   <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t3-b2" aria-expanded="false" aria-controls="t3-b2">
                     Expand
                   </button>
@@ -269,10 +308,357 @@
               </div>
             </div>
             <div class="col-md-4">
-              <div class="card h-100 shadow-sm">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
                 <div class="card-body">
                   <h5 class="card-title">Tab 3 · Box 3</h5>
-                  <p class="card-text text-body-secondary">Short description for this item.</p>
+                  <p class="card-text">Short description for this item.</p>
+                  <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t3-b3" aria-expanded="false" aria-controls="t3-b3">
+                    Expand
+                  </button>
+                  <div class="collapse mt-3" id="t3-b3">
+                    <div class="card card-body bg-body-tertiary border-0 small">
+                      Expanded content for Tab 3, Box 3.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-top py-4 mt-5">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center">
+        <span class="text-body-secondary small">© 2026 Site Name</span>
+        <ul class="nav">
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary small">Privacy</a></li>
+          <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary small">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+EOFcat << 'EOF' > index.html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Project Title</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/custom.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+      <div class="container">
+        <a class="navbar-brand fw-semibold" href="#">Site Name</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#top-grid">Grid</a></li>
+            <li class="nav-item"><a class="nav-link" href="#bottom-tabs">Tabs</a></li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-primary btn-sm mt-2 mt-lg-0" href="#bottom-tabs">Get Started</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-body-tertiary py-5">
+      <div class="container py-3">
+        <h1 class="display-3 fw-normal mb-3">Hello, world!</h1>
+        <p class="lead mb-4">
+          This is a simple hero unit, a simple jumbotron-style component for calling extra attention to featured content or information.
+        </p>
+        <hr class="my-4" />
+        <p class="mb-0">
+          It uses utility classes for typography and spacing to space content out within the larger container.
+        </p>
+      </div>
+    </header>
+
+    <!-- Top Section: 3 Columns, 3 Tiles Each -->
+    <section class="container py-5" id="top-grid">
+      <div class="row g-4">
+        <!-- Column 1 -->
+        <div class="col-md-4">
+          <div class="d-flex flex-column gap-3">
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="col-md-4">
+          <div class="d-flex flex-column gap-3">
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="col-md-4">
+          <div class="d-flex flex-column gap-3">
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">Header</div>
+              <div class="card-body">
+                <h5 class="card-title">Primary card title</h5>
+                <p class="card-text mb-0">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Section: Tabs with 3 Expandable Boxes Each -->
+    <main class="container py-5" id="bottom-tabs">
+      <ul class="nav nav-tabs mb-4" id="sectionTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-one-btn" data-bs-toggle="tab" data-bs-target="#tab-one" type="button" role="tab" aria-controls="tab-one" aria-selected="true">
+            Tab One
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-two-btn" data-bs-toggle="tab" data-bs-target="#tab-two" type="button" role="tab" aria-controls="tab-two" aria-selected="false">
+            Tab Two
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-three-btn" data-bs-toggle="tab" data-bs-target="#tab-three" type="button" role="tab" aria-controls="tab-three" aria-selected="false">
+            Tab Three
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="sectionTabsContent">
+        <!-- Tab 1 -->
+        <div class="tab-pane fade show active" id="tab-one" role="tabpanel" aria-labelledby="tab-one-btn">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
+                <div class="card-body">
+                  <h5 class="card-title">Tab 1 · Box 1</h5>
+                  <p class="card-text">Short description for this item.</p>
+                  <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t1-b1" aria-expanded="false" aria-controls="t1-b1">
+                    Expand
+                  </button>
+                  <div class="collapse mt-3" id="t1-b1">
+                    <div class="card card-body bg-body-tertiary border-0 small">
+                      Expanded content for Tab 1, Box 1.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
+                <div class="card-body">
+                  <h5 class="card-title">Tab 1 · Box 2</h5>
+                  <p class="card-text">Short description for this item.</p>
+                  <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t1-b2" aria-expanded="false" aria-controls="t1-b2">
+                    Expand
+                  </button>
+                  <div class="collapse mt-3" id="t1-b2">
+                    <div class="card card-body bg-body-tertiary border-0 small">
+                      Expanded content for Tab 1, Box 2.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
+                <div class="card-body">
+                  <h5 class="card-title">Tab 1 · Box 3</h5>
+                  <p class="card-text">Short description for this item.</p>
+                  <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t1-b3" aria-expanded="false" aria-controls="t1-b3">
+                    Expand
+                  </button>
+                  <div class="collapse mt-3" id="t1-b3">
+                    <div class="card card-body bg-body-tertiary border-0 small">
+                      Expanded content for Tab 1, Box 3.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2 -->
+        <div class="tab-pane fade" id="tab-two" role="tabpanel" aria-labelledby="tab-two-btn">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
+                <div class="card-body">
+                  <h5 class="card-title">Tab 2 · Box 1</h5>
+                  <p class="card-text">Short description for this item.</p>
+                  <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t2-b1" aria-expanded="false" aria-controls="t2-b1">
+                    Expand
+                  </button>
+                  <div class="collapse mt-3" id="t2-b1">
+                    <div class="card card-body bg-body-tertiary border-0 small">
+                      Expanded content for Tab 2, Box 1.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
+                <div class="card-body">
+                  <h5 class="card-title">Tab 2 · Box 2</h5>
+                  <p class="card-text">Short description for this item.</p>
+                  <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t2-b2" aria-expanded="false" aria-controls="t2-b2">
+                    Expand
+                  </button>
+                  <div class="collapse mt-3" id="t2-b2">
+                    <div class="card card-body bg-body-tertiary border-0 small">
+                      Expanded content for Tab 2, Box 2.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
+                <div class="card-body">
+                  <h5 class="card-title">Tab 2 · Box 3</h5>
+                  <p class="card-text">Short description for this item.</p>
+                  <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t2-b3" aria-expanded="false" aria-controls="t2-b3">
+                    Expand
+                  </button>
+                  <div class="collapse mt-3" id="t2-b3">
+                    <div class="card card-body bg-body-tertiary border-0 small">
+                      Expanded content for Tab 2, Box 3.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3 -->
+        <div class="tab-pane fade" id="tab-three" role="tabpanel" aria-labelledby="tab-three-btn">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
+                <div class="card-body">
+                  <h5 class="card-title">Tab 3 · Box 1</h5>
+                  <p class="card-text">Short description for this item.</p>
+                  <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t3-b1" aria-expanded="false" aria-controls="t3-b1">
+                    Expand
+                  </button>
+                  <div class="collapse mt-3" id="t3-b1">
+                    <div class="card card-body bg-body-tertiary border-0 small">
+                      Expanded content for Tab 3, Box 1.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
+                <div class="card-body">
+                  <h5 class="card-title">Tab 3 · Box 2</h5>
+                  <p class="card-text">Short description for this item.</p>
+                  <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t3-b2" aria-expanded="false" aria-controls="t3-b2">
+                    Expand
+                  </button>
+                  <div class="collapse mt-3" id="t3-b2">
+                    <div class="card card-body bg-body-tertiary border-0 small">
+                      Expanded content for Tab 3, Box 2.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="card-header">Header</div>
+                <div class="card-body">
+                  <h5 class="card-title">Tab 3 · Box 3</h5>
+                  <p class="card-text">Short description for this item.</p>
                   <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#t3-b3" aria-expanded="false" aria-controls="t3-b3">
                     Expand
                   </button>
